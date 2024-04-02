@@ -1,6 +1,5 @@
 [**HOME**](Home) » [**About**](About)
 ***
-**Programming**
-
+**Programming**  
 [**Coding Questions**](Coding-Questions)  
 [**Python**](Python)
