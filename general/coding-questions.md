@@ -1,3 +1,4 @@
+# Coding Questions
 - _given a string `ccdddaabb` print `2c4d2a2b`_
 - _Print the sum of the current number and the previous number from a list_
 - _Print characters from a string that are present at an even index number_
@@ -17,4 +18,8 @@
 - _Generate the Fibonacci sequence up to a specified number of terms **[Fibonacci Sequence]**_
 - _Write a function to check if two strings are anagrams of each other (contain the same characters in a different order) **[Check Anagrams]**_
 - _Write a function to count the number of words in a sentence **[Count Words in a Sentence]**_
-- 
+- _Python code to get count of each word in a text file_
+- _Python program to get all unique combinations of two Lists_
+- _Python program to find factorial of a number_
+- _Python program to find Fibonacci sequence_
+- _Python program to find power of a number without using power function_

@@ -1,0 +1,24 @@
+- _given a string `ccdddaabb` print `2c4d2a2b`_
+- _Print the sum of the current number and the previous number from a list_
+- _Print characters from a string that are present at an even index number_
+- _Remove first n characters from a string_
+- _Check if the first and last number of a list is the same_
+- _Display numbers divisible by 5 from a list_
+- _Return the count of a given substring from a string_
+- _Print the following pattern_
+- _Check Palindrome Number_
+- _Create a new list from a two list using the following condition_
+- _Write a Program to extract each digit from an integer in the reverse order_
+- _Print multiplication table form 1 to 10_
+- _Print downward Half-Pyramid Pattern with Star (asterisk)_
+- _Write a function called `exponent(base, exp)` that returns an int value of base raises to the power of exp_
+- _Write a function to reverse a string **[Reverse a String]**_
+- _Write a function to check if a given string is a palindrome (reads the same forwards and backwards) **[Palindrome Checker]**_
+- _Generate the Fibonacci sequence up to a specified number of terms **[Fibonacci Sequence]**_
+- _Write a function to check if two strings are anagrams of each other (contain the same characters in a different order) **[Check Anagrams]**_
+- _Write a function to count the number of words in a sentence **[Count Words in a Sentence]**_
+- _Python code to get count of each word in a text file_
+- _Python program to get all unique combinations of two Lists_
+- _Python program to find factorial of a number_
+- _Python program to find Fibonacci sequence_
+- _Python program to find power of a number without using power function_
