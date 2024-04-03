@@ -1,0 +1,67 @@
+# Learn Python Programming
+## Table of Contents
+- Python Tutorials
+- Python - Get Started
+- What is Python?
+- Where to use Python?
+- Python Version History
+- Install Python
+- Python - Shell/REPL
+- Python IDLE
+- Python Editors
+- Python Syntax
+- Python Keywords
+- Python Variables
+- Python Data Types
+- Number
+- String
+- List
+- Tuple
+- Set
+- Dictionary
+- Python Operators
+- Python Conditions - if, elif
+- Python While Loop
+- Python For Loop
+- User Defined Functions
+- Lambda Functions
+- Variable Scope
+- Python Modules
+- Module Attributes
+- Python Packages
+- Python PIP
+- __main__, __name__
+- Python Built-in Modules
+- OS Module
+- Sys Module
+- Math Module
+- Statistics Module
+- Collections Module
+- Random Module
+- Python Generator Function
+- Python List Comprehension
+- Python Recursion
+- Python Built-in Error Types
+- Python Exception Handling
+- Python Assert Statement
+- Define Class in Python
+- Inheritance in Python
+- Python Access Modifiers
+- Python Decorators
+- @property Decorator
+- @classmethod Decorator
+- @staticmethod Decorator
+- Python Dunder Methods
+- CRUD Operations in Python
+- Python Read, Write Files
+- Regex in Python
+- Create GUI using Tkinter
+- Python Learning Resources
+- Python API Methods
+- Python Built-in Methods
+- Python String Methods
+- Python List Methods
+- Python Set Methods
+- Python Dictionary Methods
+## Reference
+[Learn Python Programming](https://www.tutorialsteacher.com/python)
