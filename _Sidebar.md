@@ -2,5 +2,5 @@
 # **Programming**  
 [**Coding Questions**](coding-questions)  
 [**Python**](python)  
-    - [**0.TableOfContents**](0.toc)  
+    - [**0.Table of Contents**](0.toc)  
     - [**9.Classes**](9.classes)
