@@ -1,3 +1,3 @@
-1. **_given a string `ccdddaabb` print `2c4d2a2b`_**
-
-
+- _given a string `ccdddaabb` print `2c4d2a2b`_
+- _Print the sum of the current number and the previous number from a list_
+- _Print characters from a string that are present at an even index number_
