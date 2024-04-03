@@ -1,3 +1,3 @@
 [[Home]] *|*
 [[Coding Questions|coding-questions]] *|*
-[[Python|python]] *|* Copyright &copy; 2012-2021 Snowplow Analytics Ltd. [[Tips|Tips]].
+[[Python|python]] *|* Copyright &copy; 2024-2025 Interview-Guide. [[Tips|tips]].
