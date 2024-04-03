@@ -1,6 +1,7 @@
 # [**Home**](home) » [**About**](about)  
-# **Programming**  
+# **General**  
 [**Coding Questions**](coding-questions)  
+# **Programming**  
 [**Python**](python)  
     - [**0.Table of Contents**](0.toc)  
     - [**9.Classes**](9.classes)
